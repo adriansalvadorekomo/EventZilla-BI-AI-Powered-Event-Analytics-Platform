@@ -1,6 +1,6 @@
 # EventZilla analytics API. Build from the repository root (it ships the data-science reports too):
 #   docker build -f backend/Dockerfile -t twelvy1400/eventzilla-api .
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 REPORTS_DIR=/srv/reports
 WORKDIR /srv
